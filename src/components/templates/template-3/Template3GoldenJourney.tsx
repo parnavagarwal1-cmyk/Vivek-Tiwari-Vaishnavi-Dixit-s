@@ -20,7 +20,8 @@ const DEFAULT_HERO_POSTER = "/assets/templates/t3/hero-poster.webp";
 const DEFAULT_MONOGRAM = "/assets/templates/t3/monogram.webp";
 const DEFAULT_MUSIC = "/assets/templates/t3/varoon.mp3";
 const DEFAULT_RECORD = "/assets/templates/t3/music-record.png";
-const DEFAULT_STUDIO_LOGO = "/assets/templates/t3/studio-logo-white.png";
+const DEFAULT_BOUGAINVILLEA = "/assets/templates/t3/bougainvillea.webp";
+const DEFAULT_INVITE_MANDAP = "/assets/templates/t3/invite-mandap.jpg";
 
 function isPlaceholderUrl(url?: string | null): boolean {
   if (!url) return true;
@@ -1241,79 +1242,155 @@ export function Template3GoldenJourney({
 
         {/* 4. The Invitation */}
         <section className="section invite">
-          <div className="arch">
-            <div className="invite__om" data-reveal="up" lang="sa">
-              ॐ
+          <div className="arch invite__card">
+            {/* Top corner floral sprays & golden arch with lanterns (CSS-positioned) */}
+            <div className="invite__top-decor" aria-hidden="true">
+              <img
+                className="invite__floral invite__floral--tl"
+                src={DEFAULT_BOUGAINVILLEA}
+                alt=""
+                loading="lazy"
+                decoding="async"
+              />
+              <img
+                className="invite__floral invite__floral--tr"
+                src={DEFAULT_BOUGAINVILLEA}
+                alt=""
+                loading="lazy"
+                decoding="async"
+              />
+              <svg
+                className="invite__arch-svg"
+                viewBox="0 0 600 130"
+                preserveAspectRatio="none"
+              >
+                <path
+                  d="M24 128 V78 C24 34, 150 14, 300 14 C450 14, 576 34, 576 78 V128"
+                  fill="none"
+                  stroke="#c9a227"
+                  strokeWidth="1.5"
+                  opacity="0.7"
+                />
+                {/* Left hanging lantern */}
+                <line x1="68" y1="42" x2="68" y2="74" stroke="#b38728" strokeWidth="1.4" />
+                <g transform="translate(56, 74)">
+                  <path d="M12 0 L19 8 V24 L12 31 L5 24 V8 Z" fill="#f7d57a" stroke="#b38728" strokeWidth="1.4" />
+                  <ellipse cx="12" cy="16" rx="3.5" ry="6" fill="#fff7d6" />
+                </g>
+                {/* Right hanging lantern */}
+                <line x1="532" y1="42" x2="532" y2="74" stroke="#b38728" strokeWidth="1.4" />
+                <g transform="translate(520, 74)">
+                  <path d="M12 0 L19 8 V24 L12 31 L5 24 V8 Z" fill="#f7d57a" stroke="#b38728" strokeWidth="1.4" />
+                  <ellipse cx="12" cy="16" rx="3.5" ry="6" fill="#fff7d6" />
+                </g>
+              </svg>
             </div>
 
-            <p
-              className="invite__shloka"
-              data-reveal="up"
-              lang="sa"
-              style={{ transitionDelay: "0.15s" }}
-            >
-              वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ।
-              <br />
-              निर्विघ्नं कुरु मे देव शुभ कार्येषु सर्वदा॥
-            </p>
-
-            <span
-              className="rule"
-              data-reveal="fade"
-              style={{ transitionDelay: "0.25s" }}
+            {/* Side golden mandalas */}
+            <svg
+              className="invite__mandala invite__mandala--left"
+              viewBox="0 0 100 200"
               aria-hidden="true"
-            />
-
-            <h2
-              className="invite__eyebrow"
-              data-reveal="up"
-              style={{ transitionDelay: "0.3s" }}
             >
-              We Cordially Invite You
-            </h2>
-
-            <p
-              className="invite__lead"
-              data-reveal="up"
-              style={{ transitionDelay: "0.45s" }}
+              <circle cx="0" cy="100" r="88" fill="none" stroke="#c9a227" strokeWidth="1.2" strokeDasharray="4 4" />
+              <circle cx="0" cy="100" r="64" fill="none" stroke="#c9a227" strokeWidth="1.2" />
+              <circle cx="0" cy="100" r="40" fill="none" stroke="#c9a227" strokeWidth="1" strokeDasharray="2 3" />
+              <circle cx="0" cy="100" r="18" fill="none" stroke="#c9a227" strokeWidth="1.2" />
+            </svg>
+            <svg
+              className="invite__mandala invite__mandala--right"
+              viewBox="0 0 100 200"
+              aria-hidden="true"
             >
-              {wedding.introMessage ||
-                "Together with our beloved families, we request the honour of your gracious presence to celebrate the wedding of"}
-            </p>
+              <circle cx="100" cy="100" r="88" fill="none" stroke="#c9a227" strokeWidth="1.2" strokeDasharray="4 4" />
+              <circle cx="100" cy="100" r="64" fill="none" stroke="#c9a227" strokeWidth="1.2" />
+              <circle cx="100" cy="100" r="40" fill="none" stroke="#c9a227" strokeWidth="1" strokeDasharray="2 3" />
+              <circle cx="100" cy="100" r="18" fill="none" stroke="#c9a227" strokeWidth="1.2" />
+            </svg>
 
-            <div className="invite__couple">
-              <div
-                className="invite__person"
-                data-reveal="up"
-                style={{ transitionDelay: "0.6s" }}
-              >
-                <h1 className="invite__name">{brideFull}</h1>
-                <p className="invite__relation">Daughter of</p>
-                <p className="invite__parents">
-                  {wedding.brideParents || "Seema Dixit & Manoj Dixit"}
-                </p>
+            <div className="invite__body">
+              <div className="invite__om" data-reveal="up" lang="sa">
+                ॐ
               </div>
 
-              <div
-                className="invite__and"
-                data-reveal="zoom"
-                style={{ transitionDelay: "0.75s" }}
+              <p
+                className="invite__shloka"
+                data-reveal="up"
+                lang="sa"
+                style={{ transitionDelay: "0.15s" }}
+              >
+                वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ।
+                <br />
+                निर्विघ्नं कुरु मे देव शुभ कार्येषु सर्वदा॥
+              </p>
+
+              <span
+                className="rule"
+                data-reveal="fade"
+                style={{ transitionDelay: "0.25s" }}
                 aria-hidden="true"
-              >
-                &amp;
-              </div>
+              />
 
-              <div
-                className="invite__person"
+              <h2
+                className="invite__eyebrow"
                 data-reveal="up"
-                style={{ transitionDelay: "0.9s" }}
+                style={{ transitionDelay: "0.3s" }}
               >
-                <h1 className="invite__name">{groomFull}</h1>
-                <p className="invite__relation">Son of</p>
-                <p className="invite__parents">
-                  {wedding.groomParents || "Amlawati Tiwari & Mukund Tiwari"}
-                </p>
+                We Cordially Invite You
+              </h2>
+
+              <p
+                className="invite__lead"
+                data-reveal="up"
+                style={{ transitionDelay: "0.45s" }}
+              >
+                {wedding.introMessage ||
+                  "Together with our beloved families, we request the honour of your gracious presence to celebrate the wedding of"}
+              </p>
+
+              <div className="invite__couple">
+                <div
+                  className="invite__person"
+                  data-reveal="up"
+                  style={{ transitionDelay: "0.6s" }}
+                >
+                  <h1 className="invite__name">{brideFull}</h1>
+                  <p className="invite__relation">Daughter of</p>
+                  <p className="invite__parents">
+                    {wedding.brideParents || "Seema Dixit & Manoj Dixit"}
+                  </p>
+                </div>
+
+                <div
+                  className="invite__and"
+                  data-reveal="zoom"
+                  style={{ transitionDelay: "0.75s" }}
+                  aria-hidden="true"
+                >
+                  &amp;
+                </div>
+
+                <div
+                  className="invite__person"
+                  data-reveal="up"
+                  style={{ transitionDelay: "0.9s" }}
+                >
+                  <h1 className="invite__name">{groomFull}</h1>
+                  <p className="invite__relation">Son of</p>
+                  <p className="invite__parents">
+                    {wedding.groomParents || "Amlawati Tiwari & Mukund Tiwari"}
+                  </p>
+                </div>
               </div>
+            </div>
+
+            <div className="invite__bottom-scene" aria-hidden="true">
+              <img
+                src={DEFAULT_INVITE_MANDAP}
+                alt=""
+                loading="lazy"
+                decoding="async"
+              />
             </div>
           </div>
         </section>
@@ -1608,23 +1685,6 @@ export function Template3GoldenJourney({
         )}
 
         <div className="studio-credit" data-reveal="up">
-          <p className="studio-credit__label">Crafted By</p>
-          <a
-            className="studio-credit__logo-link"
-            href="https://www.srivastavastudio.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Srivastava films & Studio"
-          >
-            <img
-              src={DEFAULT_STUDIO_LOGO}
-              alt="Srivastava films & Studio"
-              width={511}
-              height={155}
-              loading="lazy"
-              decoding="async"
-            />
-          </a>
           <a
             className="studio-credit__url"
             href="https://www.srivastavastudio.com"
