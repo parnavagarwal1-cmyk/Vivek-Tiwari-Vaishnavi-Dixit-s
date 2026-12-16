@@ -20,7 +20,7 @@ const DEFAULT_HERO_POSTER = "/assets/templates/t3/hero-poster.webp";
 const DEFAULT_MONOGRAM = "/assets/templates/t3/monogram.webp";
 const DEFAULT_MUSIC = "/assets/templates/t3/varoon.mp3";
 const DEFAULT_RECORD = "/assets/templates/t3/music-record.png";
-const DEFAULT_STUDIO_LOGO = "/assets/templates/t3/studio-logo.png";
+const DEFAULT_STUDIO_LOGO = "/assets/templates/t3/studio-logo-white.png";
 
 function isPlaceholderUrl(url?: string | null): boolean {
   if (!url) return true;
@@ -31,7 +31,7 @@ function isPlaceholderUrl(url?: string | null): boolean {
 function getDefaultEventVideo(name: string, index: number): string {
   const lower = name.toLowerCase();
   if (lower.includes("engagement") || lower.includes("ring")) {
-    return "/assets/templates/t3/mehendi.mp4";
+    return "/assets/templates/t3/engagement.mp4";
   }
   if (lower.includes("haldi")) {
     return "/assets/templates/t3/haldi.mp4";
@@ -46,7 +46,7 @@ function getDefaultEventVideo(name: string, index: number): string {
     return "/assets/templates/t3/wedding.mp4";
   }
   const fallback = [
-    "/assets/templates/t3/mehendi.mp4",
+    "/assets/templates/t3/engagement.mp4",
     "/assets/templates/t3/haldi.mp4",
     "/assets/templates/t3/sangeet.mp4",
     "/assets/templates/t3/wedding.mp4",
@@ -1142,7 +1142,7 @@ export function Template3GoldenJourney({
         <img
           className="preloader__logo"
           src={DEFAULT_MONOGRAM}
-          alt={`${groomFirst} and ${brideFirst} monogram`}
+          alt={`${brideFirst} and ${groomFirst} monogram`}
           width={100}
           height={100}
         />
@@ -1226,9 +1226,9 @@ export function Template3GoldenJourney({
           </button>
 
           <div className="hero__names" ref={heroNamesRef}>
-            <h2 className="hero__name">{groomFirst}</h2>
-            <span className="hero__weds">Weds</span>
             <h2 className="hero__name">{brideFirst}</h2>
+            <span className="hero__weds">Weds</span>
+            <h2 className="hero__name">{groomFirst}</h2>
           </div>
 
           <div className="hero__scroll" ref={heroScrollRef}>
@@ -1287,10 +1287,10 @@ export function Template3GoldenJourney({
                 data-reveal="up"
                 style={{ transitionDelay: "0.6s" }}
               >
-                <h1 className="invite__name">{groomFull}</h1>
-                <p className="invite__relation">Son of</p>
+                <h1 className="invite__name">{brideFull}</h1>
+                <p className="invite__relation">Daughter of</p>
                 <p className="invite__parents">
-                  {wedding.groomParents || "Amlawati Tiwari & Mukund Tiwari"}
+                  {wedding.brideParents || "Seema Dixit & Manoj Dixit"}
                 </p>
               </div>
 
@@ -1308,10 +1308,10 @@ export function Template3GoldenJourney({
                 data-reveal="up"
                 style={{ transitionDelay: "0.9s" }}
               >
-                <h1 className="invite__name">{brideFull}</h1>
-                <p className="invite__relation">Daughter of</p>
+                <h1 className="invite__name">{groomFull}</h1>
+                <p className="invite__relation">Son of</p>
                 <p className="invite__parents">
-                  {wedding.brideParents || "Seema Dixit & Manoj Dixit"}
+                  {wedding.groomParents || "Amlawati Tiwari & Mukund Tiwari"}
                 </p>
               </div>
             </div>
@@ -1542,7 +1542,7 @@ export function Template3GoldenJourney({
               <p className="postcard__sign">
                 With love,
                 <span>
-                  {groomFirst} &amp; {brideFirst}
+                  {brideFirst} &amp; {groomFirst}
                 </span>
               </p>
             </div>
@@ -1609,7 +1609,13 @@ export function Template3GoldenJourney({
 
         <div className="studio-credit" data-reveal="up">
           <p className="studio-credit__label">Crafted By</p>
-          <div className="studio-credit__badge">
+          <a
+            className="studio-credit__logo-link"
+            href="https://www.srivastavastudio.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Srivastava films & Studio"
+          >
             <img
               src={DEFAULT_STUDIO_LOGO}
               alt="Srivastava films & Studio"
@@ -1618,7 +1624,15 @@ export function Template3GoldenJourney({
               loading="lazy"
               decoding="async"
             />
-          </div>
+          </a>
+          <a
+            className="studio-credit__url"
+            href="https://www.srivastavastudio.com"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            www.srivastavastudio.com
+          </a>
         </div>
       </footer>
     </div>
