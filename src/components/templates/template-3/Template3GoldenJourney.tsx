@@ -1685,6 +1685,7 @@ export function Template3GoldenJourney({
         )}
 
         <div className="studio-credit">
+          <p className="studio-credit__label">Crafted By</p>
           <a
             className="studio-credit__url"
             href="https://www.srivastavastudio.com"

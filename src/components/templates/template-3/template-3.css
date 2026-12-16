@@ -1781,8 +1781,19 @@ body.t3-locked {
 
 .t3-root .studio-credit {
   display: flex;
-  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
   margin: 1.35rem auto 0;
+}
+
+.t3-root .studio-credit__label {
+  font-family: var(--font-heading);
+  font-size: 0.65rem;
+  font-weight: 500;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: rgba(232, 201, 120, 0.9);
 }
 
 .t3-root .studio-credit__url {
