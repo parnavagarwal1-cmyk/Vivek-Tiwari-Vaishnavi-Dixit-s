@@ -1436,7 +1436,7 @@ body.t3-locked {
    ========================================================================== */
 
 .t3-root .footer {
-  padding: 5rem 1.5rem 4rem;
+  padding: 5rem 1.5rem 5.5rem;
   text-align: center;
   color: var(--cream);
   background: var(--maroon);
@@ -1584,6 +1584,7 @@ body.t3-locked {
 @media (max-width: 680px) {
   .t3-root .footer {
     padding-top: 4rem;
+    padding-bottom: 6.5rem;
   }
 
   .t3-root .postcard__paper {
@@ -1669,4 +1670,39 @@ body.t3-locked {
   width: 15px;
   height: 15px;
   flex: none;
+}
+
+.t3-root .studio-credit {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.7rem;
+  margin: 2.5rem auto 0;
+  max-width: 340px;
+}
+
+.t3-root .studio-credit__label {
+  font-family: var(--font-heading);
+  font-size: 0.65rem;
+  font-weight: 500;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: rgba(232, 201, 120, 0.85);
+}
+
+.t3-root .studio-credit__badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.8rem 1.4rem;
+  border-radius: 14px;
+  border: 1px solid rgba(201, 162, 39, 0.5);
+  background: linear-gradient(180deg, #faf2e2 0%, #f1e2c5 100%);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.22);
+}
+
+.t3-root .studio-credit__badge img {
+  width: min(240px, 66vw);
+  height: auto;
+  display: block;
 }

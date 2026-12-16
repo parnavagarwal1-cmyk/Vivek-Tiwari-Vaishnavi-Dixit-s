@@ -20,6 +20,7 @@ const DEFAULT_HERO_POSTER = "/assets/templates/t3/hero-poster.webp";
 const DEFAULT_MONOGRAM = "/assets/templates/t3/monogram.webp";
 const DEFAULT_MUSIC = "/assets/templates/t3/varoon.mp3";
 const DEFAULT_RECORD = "/assets/templates/t3/music-record.png";
+const DEFAULT_STUDIO_LOGO = "/assets/templates/t3/studio-logo.png";
 
 function isPlaceholderUrl(url?: string | null): boolean {
   if (!url) return true;
@@ -1605,6 +1606,20 @@ export function Template3GoldenJourney({
             )}
           </div>
         )}
+
+        <div className="studio-credit" data-reveal="up">
+          <p className="studio-credit__label">Crafted By</p>
+          <div className="studio-credit__badge">
+            <img
+              src={DEFAULT_STUDIO_LOGO}
+              alt="Srivastava films & Studio"
+              width={511}
+              height={155}
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+        </div>
       </footer>
     </div>
   );
