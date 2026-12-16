@@ -1657,7 +1657,7 @@ export function Template3GoldenJourney({
         </div>
 
         {(contactName || contactPhone) && (
-          <div className="contact-card" data-reveal="up">
+          <div className="contact-card">
             <p className="contact-card__label">Contact Person</p>
             {contactName && (
               <p className="contact-card__name">{contactName}</p>
@@ -1684,7 +1684,7 @@ export function Template3GoldenJourney({
           </div>
         )}
 
-        <div className="studio-credit" data-reveal="up">
+        <div className="studio-credit">
           <a
             className="studio-credit__url"
             href="https://www.srivastavastudio.com"
