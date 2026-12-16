@@ -74,6 +74,8 @@ export interface WeddingData {
 
   rsvpPhone: string;
   rsvpNote: string;
+  contactPersonName?: string;
+  contactPersonPhone?: string;
   footerMessage: string;
   musicUrl: string;
 

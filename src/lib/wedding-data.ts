@@ -92,6 +92,8 @@ export const VAISHNAVI_VIVEK_WEDDING: WeddingData = {
 
   rsvpPhone: "",
   rsvpNote: "",
+  contactPersonName: "Manoj Dixit",
+  contactPersonPhone: "9198472111",
   footerMessage:
     "for being part of our celebrations in Lucknow. Your love and blessings mean the world to us.",
   musicUrl: "/assets/templates/t3/varoon.mp3",
