@@ -36,7 +36,7 @@ export const VAISHNAVI_VIVEK_WEDDING: WeddingData = {
       id: "ev-1",
       name: "Engagement",
       dateLabel: "24th January 2027",
-      timeLabel: "Sunday • 11 PM Onwards",
+      timeLabel: "Sunday • 11 AM Onwards",
       venue: "Nakshatra Hotel",
       address:
         "CP-5, near Hahnemann Road, Viraj Khand, Gomti Nagar, Lucknow, Uttar Pradesh, India",
@@ -47,7 +47,7 @@ export const VAISHNAVI_VIVEK_WEDDING: WeddingData = {
       id: "ev-2",
       name: "Haldi and Mehndi",
       dateLabel: "25th January 2027",
-      timeLabel: "Monday • 11 PM Onwards",
+      timeLabel: "Monday • 11 AM Onwards",
       venue: "Nakshatra Hotel",
       address:
         "CP-5, near Hahnemann Road, Viraj Khand, Gomti Nagar, Lucknow, Uttar Pradesh, India",
